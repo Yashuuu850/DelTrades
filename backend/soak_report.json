@@ -1,0 +1,49 @@
+{
+  "verdict": "PASS",
+  "failed_checks": [],
+  "started_utc": "2026-12-25T12:54:12.090255+00:00",
+  "duration_seconds": 1800.4,
+  "symbols": [
+    "P-BTC-50200-261226",
+    "P-BTC-50600-261226"
+  ],
+  "received": {
+    "P-BTC-50200-261226": 17818,
+    "P-BTC-50600-261226": 17818
+  },
+  "distinct_updates": {
+    "P-BTC-50200-261226": 3260,
+    "P-BTC-50600-261226": 3250
+  },
+  "duplicates": {
+    "P-BTC-50200-261226": 14558,
+    "P-BTC-50600-261226": 14568
+  },
+  "older_lts": {},
+  "invalid": {},
+  "quote_age_at_receive_s": {
+    "min": 0.188,
+    "avg": 0.573,
+    "p95": 1.159,
+    "max": 7.282
+  },
+  "quote_age_sampled_each_second_s": {
+    "min": 0.193,
+    "avg": 0.623,
+    "p95": 1.209,
+    "max": 6.705
+  },
+  "percent_of_samples_older_than_8s": 0.0,
+  "max_observation_gap_s": {
+    "P-BTC-50200-261226": 1.952,
+    "P-BTC-50600-261226": 1.947
+  },
+  "heartbeats": 360,
+  "acks_probe": 1,
+  "acks_soak": 1,
+  "disconnects_total": 1,
+  "forced_disconnects": 1,
+  "reconnects": 1,
+  "recovery_seconds": 0.171,
+  "timestamp_basis": "lts, microseconds"
+}
